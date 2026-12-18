@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: sprint_raw
+    database: SPRINT_DB
+    schema: RAW
+    tables:
+      - name: sessions_raw
+      - name: attempts_raw

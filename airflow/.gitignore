@@ -1,0 +1,6 @@
+.env
+__pycache__/
+secrets/
+config/dbt/profiles.yml
+*.p8
+*.pem

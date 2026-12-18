@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: fct_sprint_session_summary
+    description: "Session-level summary of 200m sprint training."
+
+    columns:
+      - name: session_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: training_date
+        data_tests:
+          - not_null
+
+      - name: total_attempts
+        data_tests:
+          - not_null
+
+      - name: avg_steps
+        data_tests:
+          - not_null
+
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - normal
+                  - slightly injured

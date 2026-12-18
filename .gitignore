@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+aizen/
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/secrets/
+*.p8
+*.pem
+*.key
+
+# Airflow
+airflow/logs/
+airflow/config/*.generated/
+
+# dbt
+sprint_analytics/target/
+sprint_analytics/dbt_packages/
+sprint_analytics/logs/
+
+# Personal training data and generated files
+data/*
+!data/.gitkeep
+
+# Watcher runtime state
+data/.excel_watcher_state.json
+
+# General logs
+logs/
+*.log
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated Airflow configuration
+airflow/config/*.generated
+
+# Old watcher backups
+watch_excel_backup*.py
