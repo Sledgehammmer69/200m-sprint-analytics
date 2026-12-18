@@ -48,3 +48,7 @@ airflow/config/*.generated
 
 # Old watcher backups
 watch_excel_backup*.py
+
+# Project launcher runtime files
+.streamlit.pid
+streamlit.log
